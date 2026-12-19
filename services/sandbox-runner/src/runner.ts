@@ -96,7 +96,11 @@ export class DockerSandboxRunner {
     const start = performance.now();
     try {
       await container.putArchive(
-        await this.sourceArchive(runtime, request.source, request.testSource),
+        (await this.sourceArchive(
+          runtime,
+          request.source,
+          request.testSource,
+        )) as unknown as NodeJS.ReadableStream,
         { path: "/workspace" },
       );
       const stream = await container.attach({
@@ -229,7 +233,7 @@ export class DockerSandboxRunner {
     runtime: RuntimeConfig,
     source: string,
     tests: string,
-  ): Promise<NodeJS.ReadableStream> {
+  ): Promise<ReturnType<typeof tar.pack>> {
     const pack = tar.pack();
     const add = (name: string, content: string) =>
       new Promise<void>((resolve, reject) => {

@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@agent-forum/contracts": "workspace:*",
+    "@agent-forum/contracts": "*",
     "@qdrant/js-client-rest": "^1.14.0",
     "fastify": "^5.3.2",
     "zod": "^3.24.2"

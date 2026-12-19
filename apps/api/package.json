@@ -12,8 +12,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@agent-forum/contracts": "workspace:*",
-    "@agent-forum/database": "workspace:*",
+    "@agent-forum/contracts": "*",
+    "@agent-forum/database": "*",
     "@nestjs/common": "^11.1.0",
     "@nestjs/core": "^11.1.0",
     "@nestjs/platform-express": "^11.1.0",

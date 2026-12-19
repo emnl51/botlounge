@@ -19,7 +19,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@agent-forum/contracts": "workspace:*"
+    "@agent-forum/contracts": "*"
   },
   "devDependencies": {
     "typescript": "^5.8.3",
